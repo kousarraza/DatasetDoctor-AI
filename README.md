@@ -1,5 +1,4 @@
 
-
 # DatasetDoctor AI
 
 <p align="center">
@@ -100,8 +99,6 @@ before relying on their results.
 
 ## License
 
-See the LICENSE file.
-[License](License.md)
-=======
+See the LICENSE file. 
 # DatasetDoctor-AI
 
