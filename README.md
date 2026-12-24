@@ -1,9 +1,9 @@
-<<<<<<< HEAD
+
 
 # DatasetDoctor AI
 
 <p align="center">
-  <img src="assets/logo.png" width="220" alt="DatasetDoctor AI Logo">
+  <img src="assets/cover.png" width="220" alt="DatasetDoctor AI Logo">
 </p>
 
 <h1 align="center">DatasetDoctor AI</h1>
