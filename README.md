@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # DatasetDoctor AI
 
@@ -100,3 +101,6 @@ before relying on their results.
 ## License
 
 See the LICENSE file.
+=======
+# DatasetDoctor-AI
+>>>>>>> e31fb97e5b2860855ae55c08885783d40e48f7cd
