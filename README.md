@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 # DatasetDoctor AI
 
@@ -10,7 +9,7 @@
 
 <p align="center">
   Diagnose. Clean. Analyze. Predict. Explain.
-</p>
+</p> 
 
 An intelligent AI-powered platform for dataset quality assessment,
 cleaning recommendations, machine learning, and explainability.
@@ -100,7 +99,6 @@ before relying on their results.
 
 ## License
 
-See the LICENSE file.
-=======
+See the LICENSE file. 
 # DatasetDoctor-AI
->>>>>>> e31fb97e5b2860855ae55c08885783d40e48f7cd
+
